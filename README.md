@@ -69,20 +69,6 @@ Landing page para un negocio de turismo y alquiler de vehículos en San Andrés 
 | [test_visualization_R](https://github.com/lauraformore/test_visualization_R) | Pruebas de visualización de datos en R | `R` |
 | [Prueba_visualization_Python](https://github.com/lauraformore/Prueba_visualization_Python) | Pruebas de visualización de datos en Python | `Python` |
 
-*(Las descripciones de algunos de estos proyectos son genéricas — avísame si quieres que las ajuste con más detalle.)*
-
----
-
-## 📊 Estadísticas
-
-<div align="center">
-
-![Laura's GitHub stats](https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&theme=default)
-
-</div>
-
----
-
 <div align="center">
 
 📫 Contáctame por [LinkedIn](https://linkedin.com/in/laura-s-rivera-figueredo-862451315)
