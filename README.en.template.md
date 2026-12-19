@@ -1,0 +1,149 @@
+<div align="center">
+
+[Español](README.md) · **English**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:{{C1}},50:{{C2}},100:{{C3}}&height=200&section=header&text=Laura%20Rivera%20Figueredo&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Data%20Science%20%C2%B7%20Web%20Development&descAlignY=58&descSize=18&animation=twinkling" width="100%"/>
+
+<a href="https://github.com/lauraformore">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color={{TC}}&center=true&vCenter=true&width=640&lines={{LINEA}}Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<a href="https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="#web-development"><img src="https://img.shields.io/badge/Available%20for%20web%20projects-2C99B8?style=for-the-badge"/></a> <img src="https://komarev.com/ghpvc/?username=lauraformore&style=for-the-badge&color=2C5364&label=VISITS" />
+{{AVISO}}
+</div>
+
+## About me
+
+**Data Science** student at Universidad del Norte (Barranquilla, Colombia). I build **Machine Learning** models, dashboards and **landing pages** for real businesses.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Data science**
+
+EDA, classification and regression models, interpretability with SHAP, and reproducible books with Jupyter Book.
+
+</td>
+<td width="33%" valign="top">
+
+**Web development**
+
+Custom landing pages for businesses: responsive design, WhatsApp bookings and online publishing.
+
+</td>
+<td width="33%" valign="top">
+
+**Community**
+
+Vice President of **Singularity** (Data Science and AI student group, Uninorte) and member of **W-STEM**. Winner of the Geo Expo-Física science fair in 2021 and 2022.
+
+</td>
+</tr>
+</table>
+
+## Tech stack
+
+<p align="center">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,r,java,mysql,sklearn,html,css,js,docker,kubernetes,fastapi,git,github,vscode&perline=7" /></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Plotly%20Dash-3F4F75?style=flat-square&logo=plotly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=flat-square"/>
+  <img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square"/>
+  <img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Jupyter%20Book-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
+</p>
+
+## Featured projects · Fall 2026
+
+<div align="center">
+
+<a href="https://github.com/lauraformore/kinases_Investigation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/Heart_Predition_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/DASH_VIZ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/Dash_Telco_Churn_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
+
+</div>
+
+| Project | What I did | Link |
+|---|---|---|
+| **Kinase inhibitors (QSAR)** | Predicting pIC50 from chemical structure: ChEMBL, RDKit, XGBoost/LightGBM, scaffold split and SHAP | [Book](https://lauraformore.github.io/kinases_Investigation/) |
+| **Heart disease with MLOps** | Pipeline with GridSearchCV, data leakage demo, FastAPI service, Docker, Kubernetes and data drift monitoring | [Repo](https://github.com/lauraformore/Heart_Predition_ML) |
+| **Corporate bankruptcy** | 6,819 companies and 95 financial ratios: EDA in [Python](https://github.com/lauraformore/BancarrotaEmpresarial_VIZ) and [R](https://github.com/lauraformore/BancarrotaEmpresarial_R), [modeling](https://github.com/lauraformore/BancarrotaEmpresarial_ML) and a dashboard | [Demo](https://dashboardvisualitation.vercel.app) |
+| **Customer churn (Telco)** | [EDA and preprocessing](https://github.com/lauraformore/Telco_churn_prediction_ML) plus a dashboard with live prediction, SHAP and calibration | [Demo](https://dash-telco-churn-ml.onrender.com/) |
+
+<sub>Bankruptcy and Telco projects co-authored with Natalý Cárdenas. Project documentation is in Spanish.</sub>
+
+## Web development
+
+<table>
+<tr>
+<td width="60%" valign="middle">
+
+<a href="https://lauraformore.github.io/CocoExploreSAI/"><img src="assets/rivera-explore-sai.gif" width="100%" alt="Rivera Explore SAI landing page"/></a>
+
+</td>
+<td width="40%" valign="middle">
+
+### Rivera Explore SAI
+
+Landing page for a tour and vehicle rental business on San Andrés Island, Colombia: golf carts, scooters, boats, pontoons and parasailing.
+
+- Direct bookings through WhatsApp
+- Mobile-first responsive design
+- Live weather, animated counters and photo carousels
+- Hosted online at no cost
+
+<a href="https://lauraformore.github.io/CocoExploreSAI/"><img src="https://img.shields.io/badge/View%20site-2C99B8?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315"><img src="https://img.shields.io/badge/I%20want%20a%20site%20like%20this-2C5364?style=for-the-badge"/></a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+
+<br/>
+
+| Project | Description | Stack |
+|---|---|---|
+| [Gems Seeker](https://github.com/valeriaflorezs/Gems_seeker) | Educational game whose inventory is a binary search tree built from scratch. With Katherin Barrera, Natalý Cárdenas and Valeria Flórez | Python · Pygame |
+| [Exoplanet Explorer NASA](https://github.com/Mfviloria/AstroVibeProject) | Dashboard of confirmed exoplanets from the NASA Exoplanet Archive, with habitability analysis. With Mafe Viloria and Daniel Bula · [demo](https://exoplanetexplorernasa.streamlit.app) | Python · Streamlit |
+| [Politica-basada-en-datos](https://github.com/lauraformore/Politica-basada-en-datos) | Data analysis applied to public policy | Python |
+| [Guardianes-Del-Arroyo](https://github.com/lauraformore/Guardianes-Del-Arroyo) | Web project | HTML |
+| [Encriptador-](https://github.com/lauraformore/Encriptador-) | Caesar and Vigenère ciphers with Morse code output | Java |
+| [Sistema_LaProsperidad](https://github.com/lauraformore/Sistema_LaProsperidad) | System built in Java | Java |
+| [EcoFail](https://github.com/lauraformore/EcoFail) | Game built with Godot | GDScript |
+| [Graphverse](https://github.com/lauraformore/Graphverse) · [Bird-Hunt-](https://github.com/lauraformore/Bird-Hunt-) | Visualization and a game in Processing | Processing |
+
+</details>
+
+## GitHub activity
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&theme=transparent&title_color=2C99B8&border_color=2C536455&langs_count=6" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lauraformore/lauraformore/output/github-snake-dark.svg" />
+  <img alt="Contribution animation" src="https://raw.githubusercontent.com/lauraformore/lauraformore/output/github-snake.svg" />
+</picture>
+
+</div>
+
+<div align="center">
+
+Open to internships, research and web projects · [Message me on LinkedIn](https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:{{C3}},50:{{C2}},100:{{C1}}&height=110&section=footer&animation=twinkling" width="100%"/>
+
+</div>

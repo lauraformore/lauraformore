@@ -1,0 +1,27 @@
+name: Tema segun festivos
+
+on:
+  schedule:
+    - cron: "7 5 * * *"   # 00:07 hora de Colombia
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install holidays
+      - run: python scripts/tema.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md README.en.md
+          git diff --cached --quiet || git commit -m "Tema del perfil segun la fecha"
+          git push
