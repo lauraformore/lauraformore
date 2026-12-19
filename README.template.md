@@ -2,7 +2,7 @@
 
 **Español** · [English](README.en.md)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:{{C1}},50:{{C2}},100:{{C3}}&height=200&section=header&text=Laura%20Rivera%20Figueredo&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Ciencia%20de%20Datos%20%C2%B7%20Desarrollo%20Web&descAlignY=58&descSize=18&animation=twinkling" width="100%"/>
+<img src="{{BANNER}}" width="100%" alt="Laura Rivera Figueredo"/>
 
 <a href="https://github.com/lauraformore">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color={{TC}}&center=true&vCenter=true&width=640&lines={{LINEA}}Machine+Learning+%7C+Data+Visualization;Convierto+datos+en+decisiones;Landing+pages+que+venden;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vicepresidenta+de+Singularity+%40Uninorte" alt="Typing SVG" />
@@ -14,7 +14,7 @@
 {{AVISO}}
 </div>
 
-## Sobre mí
+{{SEPARADOR}}## Sobre mí
 
 Estudiante de **Ciencia de Datos** en la Universidad del Norte (Barranquilla, Colombia). Construyo modelos de **Machine Learning**, dashboards y **landing pages** para negocios reales.
 
@@ -44,7 +44,7 @@ Vicepresidenta de **Singularity** (Ciencia de Datos e IA, Uninorte) y parte de *
 </tr>
 </table>
 
-## Stack
+{{SEPARADOR}}## Stack
 
 <p align="center">
   <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=python,r,java,mysql,sklearn,html,css,js,docker,kubernetes,fastapi,git,github,vscode&perline=7" /></a>
@@ -61,7 +61,7 @@ Vicepresidenta de **Singularity** (Ciencia de Datos e IA, Uninorte) y parte de *
   <img src="https://img.shields.io/badge/Jupyter%20Book-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 </p>
 
-## Proyectos destacados · 2026-2
+{{SEPARADOR}}## Proyectos destacados · 2026-2
 
 <div align="center">
 
@@ -81,7 +81,7 @@ Vicepresidenta de **Singularity** (Ciencia de Datos e IA, Uninorte) y parte de *
 
 <sub>Bancarrota y Telco en coautoría con Natalý Cárdenas.</sub>
 
-## Desarrollo web
+{{SEPARADOR}}## Desarrollo web
 
 <table>
 <tr>
@@ -126,7 +126,7 @@ Landing page para un negocio de tours y renta de vehículos en San Andrés Isla:
 
 </details>
 
-## Actividad en GitHub
+{{SEPARADOR}}## Actividad en GitHub
 
 <div align="center">
 
@@ -140,7 +140,7 @@ Landing page para un negocio de tours y renta de vehículos en San Andrés Isla:
 
 </div>
 
-<div align="center">
+{{SEPARADOR}}<div align="center">
 
 Abierta a prácticas, investigación y proyectos web · [Escríbeme por LinkedIn](https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315)
 

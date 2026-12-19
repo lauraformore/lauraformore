@@ -2,7 +2,7 @@
 
 [Español](README.md) · **English**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F0000,50:B71C1C,100:0B6623&height=200&section=header&text=Laura%20Rivera%20Figueredo&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Data%20Science%20%C2%B7%20Web%20Development&descAlignY=58&descSize=18&animation=twinkling" width="100%"/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-en.svg?v=20261219" width="100%" alt="Laura Rivera Figueredo"/>
 
 <a href="https://github.com/lauraformore">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E6B325&center=true&vCenter=true&width=640&lines=Merry+Christmas;Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte" alt="Typing SVG" />
@@ -15,6 +15,8 @@
 <img src="https://img.shields.io/badge/Merry%20Christmas-0B6623?style=for-the-badge"/>
 
 </div>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 ## About me
 
@@ -46,6 +48,8 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
 </tr>
 </table>
 
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+
 ## Tech stack
 
 <p align="center">
@@ -62,6 +66,8 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
   <img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square"/>
   <img src="https://img.shields.io/badge/Jupyter%20Book-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 </p>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 ## Featured projects · Fall 2026
 
@@ -82,6 +88,8 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
 | **Customer churn (Telco)** | [EDA and preprocessing](https://github.com/lauraformore/Telco_churn_prediction_ML) plus a dashboard with live prediction, SHAP and calibration | [Demo](https://dash-telco-churn-ml.onrender.com/) |
 
 <sub>Bankruptcy and Telco projects co-authored with Natalý Cárdenas. Project documentation is in Spanish.</sub>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 ## Web development
 
@@ -128,6 +136,8 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
 
 </details>
 
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+
 ## GitHub activity
 
 <div align="center">
@@ -141,6 +151,8 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
 </picture>
 
 </div>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 <div align="center">
 

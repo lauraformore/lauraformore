@@ -2,7 +2,7 @@
 
 **Español** · [English](README.en.md)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F0000,50:B71C1C,100:0B6623&height=200&section=header&text=Laura%20Rivera%20Figueredo&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Ciencia%20de%20Datos%20%C2%B7%20Desarrollo%20Web&descAlignY=58&descSize=18&animation=twinkling" width="100%"/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-es.svg?v=20261219" width="100%" alt="Laura Rivera Figueredo"/>
 
 <a href="https://github.com/lauraformore">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E6B325&center=true&vCenter=true&width=640&lines=Feliz+Navidad;Machine+Learning+%7C+Data+Visualization;Convierto+datos+en+decisiones;Landing+pages+que+venden;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vicepresidenta+de+Singularity+%40Uninorte" alt="Typing SVG" />
@@ -15,6 +15,8 @@
 <img src="https://img.shields.io/badge/Feliz%20Navidad-0B6623?style=for-the-badge"/>
 
 </div>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 ## Sobre mí
 
@@ -46,6 +48,8 @@ Vicepresidenta de **Singularity** (Ciencia de Datos e IA, Uninorte) y parte de *
 </tr>
 </table>
 
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+
 ## Stack
 
 <p align="center">
@@ -62,6 +66,8 @@ Vicepresidenta de **Singularity** (Ciencia de Datos e IA, Uninorte) y parte de *
   <img src="https://img.shields.io/badge/SHAP-FF0D57?style=flat-square"/>
   <img src="https://img.shields.io/badge/Jupyter%20Book-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 </p>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 ## Proyectos destacados · 2026-2
 
@@ -82,6 +88,8 @@ Vicepresidenta de **Singularity** (Ciencia de Datos e IA, Uninorte) y parte de *
 | **Abandono de clientes (Telco)** | [EDA y preprocesamiento](https://github.com/lauraformore/Telco_churn_prediction_ML) y dashboard con predicción en vivo, SHAP y calibración | [Demo](https://dash-telco-churn-ml.onrender.com/) |
 
 <sub>Bancarrota y Telco en coautoría con Natalý Cárdenas.</sub>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 ## Desarrollo web
 
@@ -128,6 +136,8 @@ Landing page para un negocio de tours y renta de vehículos en San Andrés Isla:
 
 </details>
 
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+
 ## Actividad en GitHub
 
 <div align="center">
@@ -141,6 +151,8 @@ Landing page para un negocio de tours y renta de vehículos en San Andrés Isla:
 </picture>
 
 </div>
+
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
 
 <div align="center">
 
