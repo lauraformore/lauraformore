@@ -20,31 +20,9 @@
 
 <p align="center">{{NOTEBOOK}}</p>
 
-<table>
-<tr>
-<td width="33%" valign="top">
-
-**Data science**
-
-EDA, classification and regression models, interpretability with SHAP, and reproducible books with Jupyter Book.
-
-</td>
-<td width="33%" valign="top">
-
-**Web development**
-
-Custom landing pages for businesses: responsive design, WhatsApp bookings and online publishing.
-
-</td>
-<td width="33%" valign="top">
-
-**Community**
-
-Vice President of **Singularity** (Data Science and AI student group, Uninorte) and member of **W-STEM**. Winner of the Geo Expo-Física science fair in 2021 and 2022.
-
-</td>
-</tr>
-</table>
+- **Data science:** EDA, classification and regression models, interpretability with SHAP, and reproducible books with Jupyter Book.
+- **Web development:** Custom landing pages for businesses: responsive design, WhatsApp bookings and online publishing.
+- **Community:** Vice President of **Singularity** (Data Science and AI student group, Uninorte) and member of **W-STEM**. Winner of the Geo Expo-Física science fair in 2021 and 2022.
 
 {{SEPARADOR}}## My journey
 
@@ -163,7 +141,7 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
   <img width="100%" alt="3D contribution city" src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/profile-3d-contrib/ciudad-3d-en-claro.svg"/>
 </picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs%2Cissues&show=prs_merged&count_private=true&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&langs_count=6&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&langs_count=6&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture>
 
 <picture>
