@@ -19,6 +19,7 @@ import holidays
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import banner  # noqa: E402
 import notebook  # noqa: E402
+import recorrido  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
 BASE = (("3D0A18", "800020", "B03A5B"), "F8E3A1")  # borgona y amarillo mantequilla
@@ -188,6 +189,8 @@ def generar(hoy):
     conteo = notebook.repos_por_lenguaje()
     for idioma in ("es", "en"):
         (carpeta / f"notebook-{idioma}.svg").write_text(notebook.generar(idioma, conteo), encoding="utf-8")
+        titulo_rec = "Mi recorrido" if idioma == "es" else "My journey"
+        (carpeta / f"recorrido-{idioma}.svg").write_text(recorrido.generar(idioma, banner._foto("fluido"), titulo_rec), encoding="utf-8")
     sep_svg = banner.generar_separador(efecto, colores, hoy.toordinal() + 7)
     if sep_svg:
         (carpeta / "separador.svg").write_text(sep_svg, encoding="utf-8")
@@ -201,8 +204,9 @@ def generar(hoy):
         etiqueta = quote_plus(msg[idioma]).replace("+", "%20").replace("-", "--").replace("_", "__") if msg else ""
         aviso = f'\n<img src="https://img.shields.io/badge/{etiqueta}-{colores[2]}?style=for-the-badge"/>\n' if msg else ""
         url_banner = f"https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-{idioma}.svg?v={version}"
+        url_rec = f"https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/recorrido-{idioma}.svg?v={version}"
         url_nb = f"https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/notebook-{idioma}.svg?v={version}"
-        for k, v in {"BANNER": url_banner, "NOTEBOOK": f'<img src="{url_nb}" width="100%" alt="Notebook"/>', "SEPARADOR": separador, "C1": colores[0], "C2": colores[1], "C3": colores[2], "TC": tc, "LINEA": linea, "AVISO": aviso}.items():
+        for k, v in {"BANNER": url_banner, "RECORRIDO": f'<img src="{url_rec}" width="100%" alt="Recorrido"/>', "NOTEBOOK": f'<img src="{url_nb}" width="100%" alt="Notebook"/>', "SEPARADOR": separador, "C1": colores[0], "C2": colores[1], "C3": colores[2], "TC": tc, "LINEA": linea, "AVISO": aviso}.items():
             texto = texto.replace("{{" + k + "}}", v)
         (RAIZ / salida).write_text(texto, encoding="utf-8")
     return (msg["es"] if msg else "(tema normal)") + f"  [{efecto}]"

@@ -46,6 +46,10 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
 </tr>
 </table>
 
+{{SEPARADOR}}## My journey
+
+<p align="center">{{RECORRIDO}}</p>
+
 {{SEPARADOR}}## Tech stack
 
 <p align="center">
@@ -65,12 +69,34 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
 
 {{SEPARADOR}}## Featured projects · Fall 2026
 
+<table>
+<tr>
+<td>
+
+### Flagship project: [Customer churn and the RegionalMAPEM model](https://github.com/Nataly-Cardenas/Telco_Churn_JBook)
+
+<a href="https://doi.org/10.5281/zenodo.24268653"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24268653.svg" alt="DOI"/></a>
+
+Churn prediction on 7,043 Telco customers (IBM). We first compared **112 configurations** (7 models × 4 balancing techniques × 4 optimization methods) with nested cross-validation and statistical tests; Random Forest and XGBoost with SMOTE led (F1 = 0.638), and SHAP pointed to contract, internet service and tenure as key drivers.
+
+We then proposed **our own model, RegionalMAPEM**: it combines calibrated classifiers with weights that vary across regions of the customer space, estimated by maximum a posteriori with EM, with a **proof of convergence**. We evaluated it under a **pre-registered protocol** (223 Holm-corrected comparisons, a sealed hold-out and three extra datasets) and reported the result honestly: it ties the best benchmark and beats 7 of 11.
+
+Includes a paper, model card, unit tests, verified reproducibility and a deployed dashboard. Documentation in Spanish.
+
+<a href="https://nataly-cardenas.github.io/Telco_Churn_JBook/"><img src="https://img.shields.io/badge/Book-800020?style=for-the-badge&logo=jupyter&logoColor=white"/></a> <a href="https://github.com/Nataly-Cardenas/Telco_Churn_JBook/blob/main/paper/paper_regionalmapem.pdf"><img src="https://img.shields.io/badge/Paper%20PDF-B03A5B?style=for-the-badge"/></a> <a href="https://dash-telco-churn-ml.onrender.com/"><img src="https://img.shields.io/badge/Live%20dashboard-C27BA0?style=for-the-badge"/></a> <a href="https://github.com/Nataly-Cardenas/Telco_Churn_JBook"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<sub>Laura S. Rivera Figueredo and Natalý A. Cárdenas Izaquita · Universidad del Norte, 2026</sub>
+
+</td>
+</tr>
+</table>
+
 <div align="center">
 
 <a href="https://github.com/lauraformore/kinases_Investigation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
 <a href="https://github.com/lauraformore/Heart_Predition_ML"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
 <a href="https://github.com/lauraformore/DASH_VIZ"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
-<a href="https://github.com/lauraformore/Dash_Telco_Churn_ML"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
+<a href="https://github.com/Nataly-Cardenas/Telco_Churn_JBook"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=Nataly-Cardenas&repo=Telco_Churn_JBook&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=Nataly-Cardenas&repo=Telco_Churn_JBook&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
 
 </div>
 
@@ -79,7 +105,7 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
 | **Kinase inhibitors (QSAR)** | Predicting pIC50 from chemical structure: ChEMBL, RDKit, XGBoost/LightGBM, scaffold split and SHAP | [Book](https://lauraformore.github.io/kinases_Investigation/) |
 | **Heart disease with MLOps** | Pipeline with GridSearchCV, data leakage demo, FastAPI service, Docker, Kubernetes and data drift monitoring | [Repo](https://github.com/lauraformore/Heart_Predition_ML) |
 | **Corporate bankruptcy** | 6,819 companies and 95 financial ratios: EDA in [Python](https://github.com/lauraformore/BancarrotaEmpresarial_VIZ) and [R](https://github.com/lauraformore/BancarrotaEmpresarial_R), [modeling](https://github.com/lauraformore/BancarrotaEmpresarial_ML) and a dashboard | [Demo](https://dashboardvisualitation.vercel.app) |
-| **Customer churn (Telco)** | [EDA and preprocessing](https://github.com/lauraformore/Telco_churn_prediction_ML) plus a dashboard with live prediction, SHAP and calibration | [Demo](https://dash-telco-churn-ml.onrender.com/) |
+| **Customer churn + RegionalMAPEM** | 112 configurations, own model with convergence proof, pre-registered protocol, paper with DOI | [Book](https://nataly-cardenas.github.io/Telco_Churn_JBook/) |
 
 <sub>Bankruptcy and Telco projects co-authored with Natalý Cárdenas. Project documentation is in Spanish.</sub>
 
