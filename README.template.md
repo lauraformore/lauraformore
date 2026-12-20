@@ -158,6 +158,11 @@ Landing page para un negocio de tours y renta de vehículos en San Andrés Isla:
 
 <div align="center">
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lauraformore/lauraformore/main/profile-3d-contrib/ciudad-3d-es-oscuro.svg"/>
+  <img width="100%" alt="Ciudad 3D de contribuciones" src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/profile-3d-contrib/ciudad-3d-es-claro.svg"/>
+</picture>
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true&locale=es&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true&locale=es&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&langs_count=6&locale=es&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&langs_count=6&locale=es&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture>
 

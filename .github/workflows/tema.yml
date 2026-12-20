@@ -26,4 +26,5 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           git add README.md README.en.md assets/banner
           git diff --cached --quiet || git commit -m "Tema del perfil segun la fecha"
+          git pull --rebase
           git push

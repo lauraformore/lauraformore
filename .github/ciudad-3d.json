@@ -1,0 +1,86 @@
+[
+  {
+    "type": "normal",
+    "backgroundColor": "#FFFBF2",
+    "foregroundColor": "#3B2F33",
+    "strongColor": "#800020",
+    "weakColor": "#9A8A90",
+    "radarColor": "#B03A5B",
+    "growingAnimation": true,
+    "contribColors": [
+      "#F3E9E6",
+      "#F8E3A1",
+      "#E0A030",
+      "#B03A5B",
+      "#800020"
+    ],
+    "fileName": "ciudad-3d-es-claro.svg",
+    "l10n": {
+      "commit": "Commits",
+      "repo": "Repositorios",
+      "review": "Revisiones",
+      "pullreq": "Pull/Req",
+      "issue": "Issues",
+      "contrib": "contribuciones"
+    }
+  },
+  {
+    "type": "normal",
+    "backgroundColor": "#1E0A12",
+    "foregroundColor": "#EDE3D6",
+    "strongColor": "#F8E3A1",
+    "weakColor": "#9A8A90",
+    "radarColor": "#F48FB1",
+    "growingAnimation": true,
+    "contribColors": [
+      "#2E1520",
+      "#5A1A30",
+      "#9B2242",
+      "#C27BA0",
+      "#F8E3A1"
+    ],
+    "fileName": "ciudad-3d-es-oscuro.svg",
+    "l10n": {
+      "commit": "Commits",
+      "repo": "Repositorios",
+      "review": "Revisiones",
+      "pullreq": "Pull/Req",
+      "issue": "Issues",
+      "contrib": "contribuciones"
+    }
+  },
+  {
+    "type": "normal",
+    "backgroundColor": "#FFFBF2",
+    "foregroundColor": "#3B2F33",
+    "strongColor": "#800020",
+    "weakColor": "#9A8A90",
+    "radarColor": "#B03A5B",
+    "growingAnimation": true,
+    "contribColors": [
+      "#F3E9E6",
+      "#F8E3A1",
+      "#E0A030",
+      "#B03A5B",
+      "#800020"
+    ],
+    "fileName": "ciudad-3d-en-claro.svg"
+  },
+  {
+    "type": "normal",
+    "backgroundColor": "#1E0A12",
+    "foregroundColor": "#EDE3D6",
+    "strongColor": "#F8E3A1",
+    "weakColor": "#9A8A90",
+    "radarColor": "#F48FB1",
+    "growingAnimation": true,
+    "contribColors": [
+      "#2E1520",
+      "#5A1A30",
+      "#9B2242",
+      "#C27BA0",
+      "#F8E3A1"
+    ],
+    "fileName": "ciudad-3d-en-oscuro.svg"
+  }
+]
