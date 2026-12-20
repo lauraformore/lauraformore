@@ -2,7 +2,7 @@
 
 [Español](README.md) · **English**
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-en.svg?v=20261219" width="100%" alt="Laura Rivera Figueredo"/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-en.svg?v=20261220" width="100%" alt="Laura Rivera Figueredo"/>
 
 <a href="https://github.com/lauraformore">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E6B325&center=true&vCenter=true&width=640&lines=Merry+Christmas;Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=0B6623&center=true&vCenter=true&width=640&lines=Merry+Christmas;Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte" alt="Typing SVG"/></picture>
@@ -14,25 +14,25 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261220" width="100%" alt=""/>
 
 ## About me
 
 **Data Science** student at Universidad del Norte (Barranquilla, Colombia). I build **Machine Learning** models, dashboards and **landing pages** for real businesses.
 
-<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/notebook-en.svg?v=20261219" width="100%" alt="Notebook"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/notebook-en.svg?v=20261220" width="100%" alt="Notebook"/></p>
 
 - **Data science:** EDA, classification and regression models, interpretability with SHAP, and reproducible books with Jupyter Book.
 - **Web development:** Custom landing pages for businesses: responsive design, WhatsApp bookings and online publishing.
 - **Community:** Vice President of **Singularity** (Data Science and AI student group, Uninorte) and member of **W-STEM**. Winner of the Geo Expo-Física science fair in 2021 and 2022.
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261220" width="100%" alt=""/>
 
 ## My journey
 
-<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/recorrido-en.svg?v=20261219" width="100%" alt="Recorrido"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/recorrido-en.svg?v=20261220" width="100%" alt="Recorrido"/></p>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261220" width="100%" alt=""/>
 
 ## Tech stack
 
@@ -51,7 +51,7 @@
   <img src="https://img.shields.io/badge/Jupyter%20Book-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261220" width="100%" alt=""/>
 
 ## Featured projects · Fall 2026
 
@@ -95,7 +95,7 @@ Includes a paper, model card, unit tests, verified reproducibility and a deploye
 
 <sub>Bankruptcy and Telco projects co-authored with Natalý Cárdenas. Project documentation is in Spanish.</sub>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261220" width="100%" alt=""/>
 
 ## Web development
 
@@ -142,7 +142,7 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
 
 </details>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261220" width="100%" alt=""/>
 
 ## GitHub activity
 
@@ -163,7 +163,7 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
 
 </div>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261219" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261220" width="100%" alt=""/>
 
 <div align="center">
 
