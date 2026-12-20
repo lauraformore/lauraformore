@@ -5,7 +5,7 @@
 <img src="{{BANNER}}" width="100%" alt="Laura Rivera Figueredo"/>
 
 <a href="https://github.com/lauraformore">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color={{C3}}&center=true&vCenter=true&width=640&lines={{LINEA}}Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte" alt="Typing SVG" />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color={{TC}}&center=true&vCenter=true&width=640&lines={{LINEA}}Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color={{C3}}&center=true&vCenter=true&width=640&lines={{LINEA}}Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte" alt="Typing SVG"/></picture>
 </a>
 
 <br/>
@@ -17,6 +17,8 @@
 {{SEPARADOR}}## About me
 
 **Data Science** student at Universidad del Norte (Barranquilla, Colombia). I build **Machine Learning** models, dashboards and **landing pages** for real businesses.
+
+<p align="center">{{NOTEBOOK}}</p>
 
 <table>
 <tr>
@@ -65,10 +67,10 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
 
 <div align="center">
 
-<a href="https://github.com/lauraformore/kinases_Investigation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
-<a href="https://github.com/lauraformore/Heart_Predition_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
-<a href="https://github.com/lauraformore/DASH_VIZ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
-<a href="https://github.com/lauraformore/Dash_Telco_Churn_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/kinases_Investigation"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
+<a href="https://github.com/lauraformore/Heart_Predition_ML"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
+<a href="https://github.com/lauraformore/DASH_VIZ"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
+<a href="https://github.com/lauraformore/Dash_Telco_Churn_ML"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&description_lines_count=3&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&description_lines_count=3&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture></a>
 
 </div>
 
@@ -130,8 +132,8 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&theme=transparent&title_color=C2185B&border_color=80002055&langs_count=6" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&langs_count=6&theme=transparent&title_color=F48FB1&text_color=EDE3D6&icon_color=F8E3A1&border_color=B03A5B66"/><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&langs_count=6&theme=transparent&title_color=A3174A&text_color=3B2F33&icon_color=B8860B&border_color=80002055"/></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lauraformore/lauraformore/output/github-snake-dark.svg" />

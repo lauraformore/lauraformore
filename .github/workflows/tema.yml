@@ -18,6 +18,8 @@ jobs:
           python-version: "3.12"
       - run: pip install holidays
       - run: python scripts/tema.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Guardar cambios
         run: |
           git config user.name "github-actions[bot]"
