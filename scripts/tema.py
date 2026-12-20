@@ -206,7 +206,7 @@ def generar(hoy):
         url_banner = f"https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-{idioma}.svg?v={version}"
         url_rec = f"https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/recorrido-{idioma}.svg?v={version}"
         url_nb = f"https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/notebook-{idioma}.svg?v={version}"
-        for k, v in {"BANNER": url_banner, "RECORRIDO": f'<img src="{url_rec}" width="100%" alt="Recorrido"/>', "NOTEBOOK": f'<img src="{url_nb}" width="100%" alt="Notebook"/>', "SEPARADOR": separador, "C1": colores[0], "C2": colores[1], "C3": colores[2], "TC": tc, "LINEA": linea, "AVISO": aviso}.items():
+        for k, v in {"BANNER": url_banner, "RECORRIDO": f'<img src="{url_rec}" width="100%" alt="Recorrido"/>', "NOTEBOOK": f'<img src="{url_nb}" width="100%" alt="Notebook"/>', "SEPARADOR": separador, "C1": colores[0], "C2": colores[1], "C3": colores[2], "TC": tc, "LINEA": linea, "AVISO": ""}.items():
             texto = texto.replace("{{" + k + "}}", v)
         (RAIZ / salida).write_text(texto, encoding="utf-8")
     return (msg["es"] if msg else "(tema normal)") + f"  [{efecto}]"
