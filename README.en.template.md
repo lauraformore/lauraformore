@@ -5,12 +5,12 @@
 <img src="{{BANNER}}" width="100%" alt="Laura Rivera Figueredo"/>
 
 <a href="https://github.com/lauraformore">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color={{TC}}&center=true&vCenter=true&width=640&lines={{LINEA}}Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color={{C3}}&center=true&vCenter=true&width=640&lines={{LINEA}}Machine+Learning+%7C+Data+Visualization;Turning+data+into+decisions;Landing+pages+that+sell;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vice+President+of+Singularity+%40Uninorte" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="#web-development"><img src="https://img.shields.io/badge/Available%20for%20web%20projects-2C99B8?style=for-the-badge"/></a> <img src="https://komarev.com/ghpvc/?username=lauraformore&style=for-the-badge&color=2C5364&label=VISITS" />
+<a href="https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a> <a href="#web-development"><img src="https://img.shields.io/badge/Available%20for%20web%20projects-800020?style=for-the-badge"/></a> <img src="https://komarev.com/ghpvc/?username=lauraformore&style=for-the-badge&color=B03A5B&label=VISITS" /> <img src="https://img.shields.io/badge/Women%20in%20STEM-F8E3A1?style=for-the-badge&labelColor=800020"/>
 {{AVISO}}
 </div>
 
@@ -65,10 +65,10 @@ Vice President of **Singularity** (Data Science and AI student group, Uninorte) 
 
 <div align="center">
 
-<a href="https://github.com/lauraformore/kinases_Investigation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
-<a href="https://github.com/lauraformore/Heart_Predition_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
-<a href="https://github.com/lauraformore/DASH_VIZ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
-<a href="https://github.com/lauraformore/Dash_Telco_Churn_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/kinases_Investigation"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=kinases_Investigation&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/Heart_Predition_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Heart_Predition_ML&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/DASH_VIZ"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=DASH_VIZ&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
+<a href="https://github.com/lauraformore/Dash_Telco_Churn_ML"><img src="https://github-readme-stats.vercel.app/api/pin/?username=lauraformore&repo=Dash_Telco_Churn_ML&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&description_lines_count=3" /></a>
 
 </div>
 
@@ -101,8 +101,8 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
 - Live weather, animated counters and photo carousels
 - Hosted online at no cost
 
-<a href="https://lauraformore.github.io/CocoExploreSAI/"><img src="https://img.shields.io/badge/View%20site-2C99B8?style=for-the-badge"/></a>
-<a href="https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315"><img src="https://img.shields.io/badge/I%20want%20a%20site%20like%20this-2C5364?style=for-the-badge"/></a>
+<a href="https://lauraformore.github.io/CocoExploreSAI/"><img src="https://img.shields.io/badge/View%20site-800020?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/laura-s-rivera-figueredo-862451315"><img src="https://img.shields.io/badge/I%20want%20a%20site%20like%20this-B03A5B?style=for-the-badge"/></a>
 
 </td>
 </tr>
@@ -130,8 +130,8 @@ Landing page for a tour and vehicle rental business on San Andrés Island, Colom
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&theme=transparent&title_color=2C99B8&icon_color=2C99B8&border_color=2C536455&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&theme=transparent&title_color=2C99B8&border_color=2C536455&langs_count=6" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=lauraformore&show_icons=true&theme=transparent&title_color=C2185B&icon_color=E0A030&border_color=80002055&hide_rank=true&hide=contribs,issues&show=prs_merged&count_private=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauraformore&layout=compact&theme=transparent&title_color=C2185B&border_color=80002055&langs_count=6" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lauraformore/lauraformore/output/github-snake-dark.svg" />

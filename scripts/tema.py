@@ -20,7 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import banner  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
-BASE = (("0F2027", "203A43", "2C5364"), "2C99B8")
+BASE = (("3D0A18", "800020", "B03A5B"), "F8E3A1")  # borgona y amarillo mantequilla
 
 # Paletas reutilizables: (tres colores del degradado, color del texto animado)
 EEUU = (("B22234", "3C3B6E", "0A3161"), "FFFFFF")
@@ -174,7 +174,7 @@ SUBTITULO = {"es": "Ciencia de Datos \u00b7 Desarrollo Web", "en": "Data Science
 def generar(hoy):
     tema = elegir(hoy)
     (colores, tc), msg = (tema[0], {"es": tema[1], "en": tema[2]}) if tema else (BASE, None)
-    efecto = tema[3] if tema and len(tema) > 3 else "datos"
+    efecto = tema[3] if tema and len(tema) > 3 else ("datos" if tema else "fluido")
     carpeta = RAIZ / "assets" / "banner"
     carpeta.mkdir(parents=True, exist_ok=True)
     for idioma in ("es", "en"):
