@@ -2,7 +2,7 @@
 
 **Español** · [English](README.en.md)
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-es.svg?v=20261221" width="100%" alt="Laura Rivera Figueredo"/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/banner-es.svg?v=20261222" width="100%" alt="Laura Rivera Figueredo"/>
 
 <a href="https://github.com/lauraformore">
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E6B325&center=true&vCenter=true&width=640&lines=Feliz+Navidad;Machine+Learning+%7C+Data+Visualization;Convierto+datos+en+decisiones;Landing+pages+que+venden;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vicepresidenta+de+Singularity+%40Uninorte"/><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=0B6623&center=true&vCenter=true&width=640&lines=Feliz+Navidad;Machine+Learning+%7C+Data+Visualization;Convierto+datos+en+decisiones;Landing+pages+que+venden;Python+%C2%B7+R+%C2%B7+SQL+%C2%B7+Power+BI;Vicepresidenta+de+Singularity+%40Uninorte" alt="Typing SVG"/></picture>
@@ -14,25 +14,25 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261221" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261222" width="100%" alt=""/>
 
 ## Sobre mí
 
 Estudiante de **Ciencia de Datos** en la Universidad del Norte (Barranquilla, Colombia). Construyo modelos de **Machine Learning**, dashboards y **landing pages** para negocios reales.
 
-<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/notebook-es.svg?v=20261221" width="100%" alt="Notebook"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/notebook-es.svg?v=20261222" width="100%" alt="Notebook"/></p>
 
 - **Ciencia de datos:** EDA, modelos de clasificación y regresión, interpretabilidad con SHAP y libros reproducibles con Jupyter Book.
 - **Desarrollo web:** Landing pages a la medida para negocios: diseño responsive, reservas por WhatsApp y publicación en línea.
 - **Comunidad:** Vicepresidenta de **Singularity** (Ciencia de Datos e IA, Uninorte) y parte de **W-STEM**. Ganadora de la Geo Expo-Física 2021 y 2022.
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261221" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261222" width="100%" alt=""/>
 
 ## Mi recorrido
 
-<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/recorrido-es.svg?v=20261221" width="100%" alt="Recorrido"/></p>
+<p align="center"><img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/recorrido-es.svg?v=20261222" width="100%" alt="Recorrido"/></p>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261221" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261222" width="100%" alt=""/>
 
 ## Stack
 
@@ -51,7 +51,7 @@ Estudiante de **Ciencia de Datos** en la Universidad del Norte (Barranquilla, Co
   <img src="https://img.shields.io/badge/Jupyter%20Book-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261221" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261222" width="100%" alt=""/>
 
 ## Proyectos destacados · 2026-2
 
@@ -95,7 +95,7 @@ Incluye paper, ficha del modelo, pruebas unitarias, reproducibilidad verificada 
 
 <sub>Bancarrota y Telco en coautoría con Natalý Cárdenas.</sub>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261221" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261222" width="100%" alt=""/>
 
 ## Desarrollo web
 
@@ -142,7 +142,7 @@ Landing page para un negocio de tours y renta de vehículos en San Andrés Isla:
 
 </details>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261221" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261222" width="100%" alt=""/>
 
 ## Actividad en GitHub
 
@@ -163,7 +163,7 @@ Landing page para un negocio de tours y renta de vehículos en San Andrés Isla:
 
 </div>
 
-<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261221" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/lauraformore/lauraformore/main/assets/banner/separador.svg?v=20261222" width="100%" alt=""/>
 
 <div align="center">
 
